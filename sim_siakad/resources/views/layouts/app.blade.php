@@ -39,6 +39,7 @@
                 <a href="{{ route('edlink.materi.index') }}" class="block rounded-lg px-3 py-2 hover:bg-slate-800 {{ request()->routeIs('edlink.materi.*') ? 'bg-slate-800 text-white' : '' }}">Materi EdLink</a>
                 <a href="{{ route('edlink.tugas.index') }}" class="block rounded-lg px-3 py-2 hover:bg-slate-800 {{ request()->routeIs('edlink.tugas.*') ? 'bg-slate-800 text-white' : '' }}">Tugas EdLink</a>
                 <a href="{{ route('cbt.index') }}" class="block rounded-lg px-3 py-2 hover:bg-slate-800 {{ request()->routeIs('cbt.*') ? 'bg-slate-800 text-white' : '' }}">Ujian CBT</a>
+                <a href="{{ route('elearning.launch') }}" class="block rounded-lg px-3 py-2 text-sky-300 hover:bg-slate-800 hover:text-white">E-Learning</a>
                 <a href="{{ route('pengumuman.index') }}" class="block rounded-lg px-3 py-2 hover:bg-slate-800 {{ request()->routeIs('pengumuman.*') ? 'bg-slate-800 text-white' : '' }}">Pengumuman</a>
             @endif
 

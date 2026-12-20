@@ -22,6 +22,7 @@ use App\Http\Controllers\Cbt\UjianController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\Edlink\MateriController;
 use App\Http\Controllers\Edlink\TugasController;
+use App\Http\Controllers\ElearningLaunchController;
 use App\Http\Controllers\Master\DosenController;
 use App\Http\Controllers\Master\KelasController;
 use App\Http\Controllers\Master\MahasiswaController;
@@ -40,6 +41,7 @@ require __DIR__.'/auth.php';
 Route::middleware(['auth', 'active', 'single.session', 'session.timeout'])->group(function (): void {
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
     Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
+    Route::get('/elearning/launch', [ElearningLaunchController::class, 'launch'])->name('elearning.launch');
 
     Route::post('/impersonate/stop', [ImpersonationController::class, 'stop'])->name('impersonate.stop');
     Route::post('/impersonate/{user}', [ImpersonationController::class, 'start'])->whereNumber('user')->name('impersonate.start');

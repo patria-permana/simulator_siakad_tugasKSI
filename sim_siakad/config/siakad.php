@@ -52,6 +52,17 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | E-Learning
+    |--------------------------------------------------------------------------
+    |
+    | Alamat dasar aplikasi E-Learning yang terpisah. Token sesi SIAKAD
+    | diteruskan melalui redirect /elearning/launch untuk proses SSO.
+    |
+    */
+    'elearning_url' => rtrim((string) env('SIAKAD_ELEARNING_URL', 'http://localhost:8001'), '/'),
+
+    /*
+    |--------------------------------------------------------------------------
     | Ketentuan Penilaian Kampus
     |--------------------------------------------------------------------------
     |
